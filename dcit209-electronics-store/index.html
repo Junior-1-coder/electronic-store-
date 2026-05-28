@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="INO ELECTRONICS e-commerce mini-project website for DCIT 209.">
+  <title>Home | INO ELECTRONICS</title>
+  <link rel="icon" href="media/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="top-strip">
+  <div class="container">
+    <span>Free Accra delivery on orders above GH₵ 1,000</span>
+    <span>Call: 0249988079 | Email: inopoku004@st.ug.edu.gh</span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-grid">
+    <a class="brand" href="index.html" aria-label="INO ELECTRONICS home">
+      <img src="media/logo.svg" alt="INO lightning logo">
+      <span>INO ELECTRONICS</span>
+    </a>
+    <button class="icon-btn nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" data-nav-toggle>☰</button>
+    <nav class="primary-nav" aria-label="Primary navigation" data-primary-nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+<li><a href="products.html" class="">Products</a></li>
+<li><a href="product.html" class="">Featured</a></li>
+<li><a href="cart.html" class="">Cart</a></li>
+<li><a href="checkout.html" class="">Checkout</a></li>
+<li><a href="about.html" class="">About</a></li>
+<li><a href="contact.html" class="">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" aria-label="Open product search" aria-expanded="false" data-search-toggle>🔎</button>
+      <button class="icon-btn" type="button" aria-label="Toggle high contrast mode" data-contrast-toggle>◐</button>
+      <a class="icon-btn" href="cart.html" aria-label="View shopping cart">🛒<span class="cart-badge">3</span></a>
+    </div>
+  </div>
+  <div class="search-panel" data-search-panel hidden>
+    <div class="container">
+      <form class="search-form" action="products.html" method="get">
+        <label class="skip-link" for="site-search">Search INO products</label>
+        <input id="site-search" name="q" type="search" placeholder="Search smartphones, laptops, headphones...">
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-label="Featured INO ELECTRONICS technology deals">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="media/photos/human-showroom.jpg" aria-hidden="true">
+    <source src="media/ino-real-people-bright-sides-hero.webm" type="video/webm">
+    <source src="media/ino-real-people-bright-sides-hero.mp4" type="video/mp4">
+    Your browser does not support the background video.
+  </video>
+  <div class="container hero-content">
+    <span class="eyebrow">2026 student tech deals</span>
+    <h1>Upgrade your digital life with trusted electronics.</h1>
+    <p>Shop smartphones, laptops, audio devices and accessories with simple navigation, secure checkout, accessible features and mobile-friendly layouts.</p>
+    <div class="hero-cta"><a class="btn warning" href="products.html">Shop products</a><a class="btn secondary" href="about.html">Learn about us</a></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="section-heading"><div><span class="eyebrow">Categories</span><h2>Popular departments</h2></div><a href="products.html">Browse all →</a></div>
+    <div class="grid four">
+      <article class="card"><h3>Smartphones</h3><p>5G phones and protective accessories for campus and work.</p></article>
+      <article class="card"><h3>Laptops</h3><p>Portable performance devices for online learning and productivity.</p></article>
+      <article class="card"><h3>Audio</h3><p>Headphones, speakers and microphones for calls and entertainment.</p></article>
+      <article class="card"><h3>Wearables</h3><p>Smart watches and fitness trackers for healthy lifestyles.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="container">
+    <div class="section-heading"><div><span class="eyebrow">Featured</span><h2>Best sellers this week</h2></div></div>
+    <div class="grid three"><article class="product-card" data-product-card>
+  <img src="media/photos/human-phone.jpg" alt="Real photo of Nova X5 Smartphone">
+  <div class="product-body">
+    <span class="badge">Smartphones</span>
+    <h3>Nova X5 Smartphone</h3>
+    <p>Triple camera, 5G, 256GB storage and all-day battery.</p>
+    <div class="product-meta"><span class="price">GH₵ 3,499</span><span>In stock</span></div>
+    <a class="btn" href="product.html">View details</a>
+  </div>
+</article>
+<article class="product-card" data-product-card>
+  <img src="media/photos/human-laptop.jpg" alt="Real photo of EdgeBook Air 14">
+  <div class="product-body">
+    <span class="badge">Laptops</span>
+    <h3>EdgeBook Air 14</h3>
+    <p>Lightweight student laptop with 16GB RAM and 1TB SSD.</p>
+    <div class="product-meta"><span class="price">GH₵ 8,250</span><span>In stock</span></div>
+    <a class="btn" href="product.html">View details</a>
+  </div>
+</article>
+<article class="product-card" data-product-card>
+  <img src="media/photos/human-headphones.jpg" alt="Real photo of Pulse ANC Headphones">
+  <div class="product-body">
+    <span class="badge">Audio</span>
+    <h3>Pulse ANC Headphones</h3>
+    <p>Wireless headphones with active noise cancellation.</p>
+    <div class="product-meta"><span class="price">GH₵ 899</span><span>In stock</span></div>
+    <a class="btn" href="product.html">View details</a>
+  </div>
+</article></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container banner">
+    <div><span class="eyebrow">Multimedia showcase</span><h2>Hear our quick store jingle</h2><p>This page uses MP4 video and WAV audio to meet multimedia-format requirements.</p><div class="audio-card"><audio controls preload="metadata"><source src="media/tech-jingle.wav" type="audio/wav">Your browser does not support the audio element.</audio></div></div>
+    <img src="media/photos/human-tech-team.jpg" alt="Laptop and smartphone devices displayed together">
+  </div>
+</section>
+<section class="section alt">
+  <div class="container grid two">
+    <div>
+      <span class="eyebrow">Why shop with us</span><h2>Built around e-business principles</h2>
+      <ul class="check-list"><li>Clear product catalogue and electronic ordering flow.</li><li>Secure checkout prototype with delivery and payment options.</li><li>Responsive design for mobile, tablet and 1024×768 desktop screens.</li><li>Accessible navigation, labels, alt text and high-contrast mode.</li></ul>
+    </div>
+    <aside class="panel newsfeed" aria-label="Social media newsfeed">
+      <h2>Social newsfeed</h2>
+      <article class="feed-post"><div class="feed-header"><span class="feed-avatar">INO</span><span>@INOElectronicsGH</span></div><p>New EdgeBook Air 14 stock has arrived for distance-learning students.</p></article>
+      <article class="feed-post"><div class="feed-header"><span class="feed-avatar">INO</span><span>@INOElectronicsGH</span></div><p>Tip: use our high-contrast button for improved visibility when browsing at night.</p></article>
+      <article class="feed-post"><div class="feed-header"><span class="feed-avatar">INO</span><span>@INOElectronicsGH</span></div><p>Weekend promo: free delivery inside Accra on orders above GH₵ 1,000.</p></article>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html"><img src="media/logo.svg" alt=""><span>INO ELECTRONICS</span></a>
+      <p>INO ELECTRONICS is a student-built e-commerce prototype for secure online technology shopping in Ghana.</p>
+      <div class="social-buttons" aria-label="Social media links">
+        <a href="https://facebook.com" aria-label="INO on Facebook">Facebook</a>
+        <a href="https://x.com" aria-label="INO on X">X</a>
+        <a href="https://instagram.com" aria-label="INO on Instagram">Instagram</a>
+      </div>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <ul><li><a href="products.html">Smartphones</a></li><li><a href="products.html">Laptops</a></li><li><a href="products.html">Audio</a></li><li><a href="products.html">Accessories</a></li></ul>
+    </div>
+    <div>
+      <h3>Support</h3>
+      <ul><li><a href="contact.html">Contact</a></li><li><a href="checkout.html">Delivery</a></li><li><a href="about.html#accessibility">Accessibility</a></li><li><a href="about.html#testing">Browser testing</a></li></ul>
+    </div>
+    <div>
+      <h3>Newsletter</h3>
+      <form class="search-form" action="contact.html" method="get">
+        <label class="skip-link" for="newsletter-email">Email address</label>
+        <input id="newsletter-email" type="email" name="email" placeholder="inopoku004@st.ug.edu.gh" required>
+        <button class="btn warning" type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="container copyright">© <span data-year></span> INO ELECTRONICS. Academic mini-project prototype by Isaac Nana Opoku.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="INO ELECTRONICS e-commerce mini-project website for DCIT 209.">
+  <title>About | INO ELECTRONICS</title>
+  <link rel="icon" href="media/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="top-strip">
+  <div class="container">
+    <span>Free Accra delivery on orders above GH₵ 1,000</span>
+    <span>Call: 0249988079 | Email: inopoku004@st.ug.edu.gh</span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-grid">
+    <a class="brand" href="index.html" aria-label="INO ELECTRONICS home">
+      <img src="media/logo.svg" alt="INO lightning logo">
+      <span>INO ELECTRONICS</span>
+    </a>
+    <button class="icon-btn nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" data-nav-toggle>☰</button>
+    <nav class="primary-nav" aria-label="Primary navigation" data-primary-nav>
+      <ul>
+        <li><a href="index.html" class="">Home</a></li>
+<li><a href="products.html" class="">Products</a></li>
+<li><a href="product.html" class="">Featured</a></li>
+<li><a href="cart.html" class="">Cart</a></li>
+<li><a href="checkout.html" class="">Checkout</a></li>
+<li><a href="about.html" class="active">About</a></li>
+<li><a href="contact.html" class="">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" aria-label="Open product search" aria-expanded="false" data-search-toggle>🔎</button>
+      <button class="icon-btn" type="button" aria-label="Toggle high contrast mode" data-contrast-toggle>◐</button>
+      <a class="icon-btn" href="cart.html" aria-label="View shopping cart">🛒<span class="cart-badge">3</span></a>
+    </div>
+  </div>
+  <div class="search-panel" data-search-panel hidden>
+    <div class="container">
+      <form class="search-form" action="products.html" method="get">
+        <label class="skip-link" for="site-search">Search INO products</label>
+        <input id="site-search" name="q" type="search" placeholder="Search smartphones, laptops, headphones...">
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="container"><div class="breadcrumbs"><a href="index.html">Home</a> / About</div><h1>About INO</h1><p>An original e-commerce concept designed for DCIT 209.</p><p><strong>Student:</strong> Isaac Nana Opoku | <strong>Phone:</strong> 0249988079</p></div></section>
+<section class="section"><div class="container grid two">
+  <div><span class="eyebrow">Our concept</span><h2>Reliable technology retail for Ghanaian students and professionals</h2><p>INO ELECTRONICS demonstrates a business-to-consumer architecture: customers browse a catalogue, view product details, add items to a cart and complete checkout through a responsive web interface.</p><p>The design uses consistent navigation, visible calls to action, readable typography and product-focused imagery.</p></div>
+  <img src="media/photos/human-tech-team.jpg" alt="Photo of devices sold by INO ELECTRONICS">
+</div></section>
+<section class="section alt" id="accessibility"><div class="container"><span class="eyebrow">Accessibility</span><h2>Accessible features included</h2><div class="grid three"><article class="card"><h3>Keyboard skip link</h3><p>Users can jump directly to the main content without tabbing through every navigation item.</p></article><article class="card"><h3>High contrast mode</h3><p>The ◐ button changes colour contrast for users with low vision.</p></article><article class="card"><h3>Labels and alt text</h3><p>Forms use labels and product images include meaningful alternative text.</p></article></div></div></section>
+<section class="section" id="testing"><div class="container"><span class="eyebrow">Compatibility</span><h2>Browser and device testing plan</h2><ul class="check-list"><li>Browsers: Google Chrome 125+ and Mozilla Firefox 126+.</li><li>Devices: Android/iPhone mobile screen and laptop/desktop screen.</li><li>Resolution target: 1024×768 without horizontal scrolling.</li><li>Responsive CSS uses grids, flexible images and media queries.</li></ul></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html"><img src="media/logo.svg" alt=""><span>INO ELECTRONICS</span></a>
+      <p>INO ELECTRONICS is a student-built e-commerce prototype for secure online technology shopping in Ghana.</p>
+      <div class="social-buttons" aria-label="Social media links">
+        <a href="https://facebook.com" aria-label="INO on Facebook">Facebook</a>
+        <a href="https://x.com" aria-label="INO on X">X</a>
+        <a href="https://instagram.com" aria-label="INO on Instagram">Instagram</a>
+      </div>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <ul><li><a href="products.html">Smartphones</a></li><li><a href="products.html">Laptops</a></li><li><a href="products.html">Audio</a></li><li><a href="products.html">Accessories</a></li></ul>
+    </div>
+    <div>
+      <h3>Support</h3>
+      <ul><li><a href="contact.html">Contact</a></li><li><a href="checkout.html">Delivery</a></li><li><a href="about.html#accessibility">Accessibility</a></li><li><a href="about.html#testing">Browser testing</a></li></ul>
+    </div>
+    <div>
+      <h3>Newsletter</h3>
+      <form class="search-form" action="contact.html" method="get">
+        <label class="skip-link" for="newsletter-email">Email address</label>
+        <input id="newsletter-email" type="email" name="email" placeholder="inopoku004@st.ug.edu.gh" required>
+        <button class="btn warning" type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="container copyright">© <span data-year></span> INO ELECTRONICS. Academic mini-project prototype by Isaac Nana Opoku.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

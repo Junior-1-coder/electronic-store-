@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="INO ELECTRONICS e-commerce mini-project website for DCIT 209.">
+  <title>Checkout | INO ELECTRONICS</title>
+  <link rel="icon" href="media/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="top-strip">
+  <div class="container">
+    <span>Free Accra delivery on orders above GH₵ 1,000</span>
+    <span>Call: 0249988079 | Email: inopoku004@st.ug.edu.gh</span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-grid">
+    <a class="brand" href="index.html" aria-label="INO ELECTRONICS home">
+      <img src="media/logo.svg" alt="INO lightning logo">
+      <span>INO ELECTRONICS</span>
+    </a>
+    <button class="icon-btn nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" data-nav-toggle>☰</button>
+    <nav class="primary-nav" aria-label="Primary navigation" data-primary-nav>
+      <ul>
+        <li><a href="index.html" class="">Home</a></li>
+<li><a href="products.html" class="">Products</a></li>
+<li><a href="product.html" class="">Featured</a></li>
+<li><a href="cart.html" class="">Cart</a></li>
+<li><a href="checkout.html" class="active">Checkout</a></li>
+<li><a href="about.html" class="">About</a></li>
+<li><a href="contact.html" class="">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" type="button" aria-label="Open product search" aria-expanded="false" data-search-toggle>🔎</button>
+      <button class="icon-btn" type="button" aria-label="Toggle high contrast mode" data-contrast-toggle>◐</button>
+      <a class="icon-btn" href="cart.html" aria-label="View shopping cart">🛒<span class="cart-badge">3</span></a>
+    </div>
+  </div>
+  <div class="search-panel" data-search-panel hidden>
+    <div class="container">
+      <form class="search-form" action="products.html" method="get">
+        <label class="skip-link" for="site-search">Search INO products</label>
+        <input id="site-search" name="q" type="search" placeholder="Search smartphones, laptops, headphones...">
+        <button class="btn" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><div class="container"><div class="breadcrumbs"><a href="index.html">Home</a> / Checkout</div><h1>Checkout</h1><p>Enter delivery and payment information for the order.</p></div></section>
+<section class="section"><div class="container grid two">
+  <form class="panel card" action="contact.html" method="get">
+    <h2>Delivery details</h2><div class="form-grid">
+      <div class="form-group"><label for="first-name">First name</label><input class="form-control" id="first-name" name="first-name" required></div>
+      <div class="form-group"><label for="last-name">Last name</label><input class="form-control" id="last-name" name="last-name" required></div>
+      <div class="form-group full"><label for="address">Delivery address</label><input class="form-control" id="address" name="address" required></div>
+      <div class="form-group"><label for="phone">Phone number</label><input class="form-control" id="phone" name="phone" type="tel" required></div>
+      <div class="form-group"><label for="payment">Payment method</label><select class="form-control" id="payment" name="payment"><option>Mobile Money</option><option>Card payment</option><option>Pay on delivery</option></select></div>
+      <div class="form-group full"><label for="notes">Delivery notes</label><textarea class="form-control" id="notes" name="notes" placeholder="Optional instructions"></textarea></div>
+    </div><button class="btn" type="submit">Place order</button>
+  </form>
+  <aside class="panel total-box"><h2>Secure e-business checkout</h2><ul class="check-list"><li>Form labels assist screen-reader users.</li><li>Keyboard-friendly fields and buttons.</li><li>Multiple payment options for customer convenience.</li><li>Order data would normally be processed by a secure server.</li></ul><p class="price">Amount due: GH₵ 4,818</p></aside>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand" href="index.html"><img src="media/logo.svg" alt=""><span>INO ELECTRONICS</span></a>
+      <p>INO ELECTRONICS is a student-built e-commerce prototype for secure online technology shopping in Ghana.</p>
+      <div class="social-buttons" aria-label="Social media links">
+        <a href="https://facebook.com" aria-label="INO on Facebook">Facebook</a>
+        <a href="https://x.com" aria-label="INO on X">X</a>
+        <a href="https://instagram.com" aria-label="INO on Instagram">Instagram</a>
+      </div>
+    </div>
+    <div>
+      <h3>Shop</h3>
+      <ul><li><a href="products.html">Smartphones</a></li><li><a href="products.html">Laptops</a></li><li><a href="products.html">Audio</a></li><li><a href="products.html">Accessories</a></li></ul>
+    </div>
+    <div>
+      <h3>Support</h3>
+      <ul><li><a href="contact.html">Contact</a></li><li><a href="checkout.html">Delivery</a></li><li><a href="about.html#accessibility">Accessibility</a></li><li><a href="about.html#testing">Browser testing</a></li></ul>
+    </div>
+    <div>
+      <h3>Newsletter</h3>
+      <form class="search-form" action="contact.html" method="get">
+        <label class="skip-link" for="newsletter-email">Email address</label>
+        <input id="newsletter-email" type="email" name="email" placeholder="inopoku004@st.ug.edu.gh" required>
+        <button class="btn warning" type="submit">Join</button>
+      </form>
+    </div>
+  </div>
+  <div class="container copyright">© <span data-year></span> INO ELECTRONICS. Academic mini-project prototype by Isaac Nana Opoku.</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
